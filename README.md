@@ -86,7 +86,7 @@ to a simple, scriptable Rich interface.
 ### One-line install (recommended)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/tdm-project/tdm/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/arashi-00/TDM/main/install.sh | bash
 ```
 
 This installs TDM (and `yt-dlp`, including the `yt-dlp-ejs` JavaScript
@@ -106,7 +106,7 @@ tdm
 Best if you want to hack on TDM or pin a specific checkout:
 
 ```bash
-git clone https://github.com/tdm-project/tdm.git
+git clone https://github.com/arashi-00/TDM.git
 cd tdm
 ./install.sh
 ```
@@ -412,7 +412,7 @@ progress handed back via `call_from_thread`.
 ## Development
 
 ```bash
-git clone https://github.com/tdm-project/tdm.git
+git clone https://github.com/arashi-00/TDM.git
 cd tdm
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"          # installs yt-dlp, yt-dlp-ejs, rich, textual, pytest

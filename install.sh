@@ -2,7 +2,7 @@
 # TDM installer for Linux. No root needed.
 set -euo pipefail
 
-REPO=${TDM_REPO:-"https://github.com/tdm-project/tdm.git"}
+REPO=${TDM_REPO:-"https://github.com/arashi-00/TDM.git"}
 BIN_DIR="$HOME/.local/bin"
 PY="${PYTHON:-python3}"
 
